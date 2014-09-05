@@ -3,7 +3,6 @@
 <pre>
 - css
   - less
-    _less-tiedostot tänne_
   site.css
 - js
   - app
