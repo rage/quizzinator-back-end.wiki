@@ -7,16 +7,17 @@
 ## Quiz
 
 <pre>
-title: Text
-id: Integer
+title:text
+id:integer
 </pre>
 
 ## OpenQuestion
 
 <pre>
-question: Text
-id: Integer
-quiz_id: Integer
+question:text
+order:integer
+id:integer
+quiz_id:integer
 </pre>
 
 # Kontrollerit
