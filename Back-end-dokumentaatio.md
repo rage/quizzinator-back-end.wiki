@@ -1,6 +1,7 @@
 # Taulut
 
 ![](http://yuml.me/f43f65c9)
+[Muokkaa](http://yuml.me/edit/f43f65c9)
 
 ## Quiz
 
