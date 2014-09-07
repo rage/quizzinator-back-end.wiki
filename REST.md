@@ -1,4 +1,23 @@
-# POST /quiz
+# Taulut
+
+## Quiz
+
+<pre>
+title: Text
+id: Integer
+</pre>
+
+## OpenQuestion
+
+<pre>
+question: Text
+id: Integer
+quiz_id: Integer
+</pre>
+
+# Kontrollerit
+
+## POST /quiz
 <pre>
 {
    title: 'My quiz',
@@ -13,7 +32,7 @@
 }
 </pre>
 
-#GET /quiz/{id}
+## GET /quiz/{id}
 <pre>
 {
    title: 'My quiz',
