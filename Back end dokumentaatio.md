@@ -1,5 +1,7 @@
 # Taulut
 
+![](http://yuml.me/f43f65c9)
+
 ## Quiz
 
 <pre>
