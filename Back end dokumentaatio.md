@@ -30,7 +30,7 @@ quiz_id:integer
       {
          type: 'open_question',
          order: 0,
-         title: 'My question'
+         question: 'My question'
       },
       ...
    ]
@@ -45,7 +45,7 @@ quiz_id:integer
       {
          type: 'open_question',
          order: 0,
-         title: 'My question'
+         question: 'My question'
       },
       ...
    ]
