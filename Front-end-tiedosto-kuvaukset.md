@@ -1,3 +1,4 @@
+<pre>
 **answer_reader_module**
 Answer_reader_module lukee question- ja answer jotka sijaitsevat quiz-olioiden sisällä ja palauttavat niiden sisällä olevan tiedon. Questioneja lukevat funktiot palauttavat kysymyksen ja sen arvon. Read_answers käy läpi kaikki quizin kysymykset ja tallentaa niihin littyvät vaustaukset taulukkoon, jonka se sitten palauttaa.
 -Funktiot
@@ -42,3 +43,4 @@ renderöinti funktioita.
   -quiz_authenticate_display
   -quiz_form_display
   -quiz_display
+</pre>
