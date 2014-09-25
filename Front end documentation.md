@@ -4,7 +4,21 @@
 -build
   -roboto
     -...
+  -templates
+    -widgets
+      checkbox_question.html
+      open_question.html
+      multiple_choice_question.html
+      text_container.html
+    answered.html
+    error.html
+    login.html
+    peer_review_form.html
+    quiz_form.html
+  quiz.min.css
+  quiz.min.js
 -css
+  quiz.less
 -js
   -controllers
     main_controller.js
