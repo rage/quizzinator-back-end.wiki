@@ -1,19 +1,38 @@
 <pre>
-**answer_reader_module**
-Answer_reader_module reads question nad answer objects that are located inside quiz objects and returns the information that they contain. Functions that read the questions return its question field and its value fields. Read_answers iterates through all queswtions in a quiz object, adss every answer associated to the questions into a array and returns the array..
--Fumctions
-  -open_question
-  -multiple_choice_question
-  -checkbox_question
-  -read_answers
+**answer_formatter**
+Answer_formatter handles formatting the contents of question and answer object into a format that the other parts of the application can handle. It contains separate functions for formatting input and output. Functions that are called by other modules are nested inside the _public variable. The functions contained there use the module's formatting functions. The formatting functions for input are nested inside the inpu_formatters variable and the functions for output inside the output_formatters variable.
+
+Private functions:
+  -basic_input_formatter(item, type)
+  -var input_formatters {
+    -open_question(item)
+    -checkbox_question(item)
+    -multiple_choice_question(item)
+    -test_container(item) }
+  -basic_output_formatter(item)
+  -var output_formatters {
+    -open_question(item)
+    -checkbox_question(item)
+    -multiple_choice_question(item) }
+
+Public functions:
+  -_public.input(quiz)
+  -_public.output(quiz)
 
 **api_module.js**
 
-**authentication_module**
-Authentication_module handles the authentication of the users. A user is recognized by its user id, which is stored into a cookie and into the applications storage.
--Functions
-  -log_user
-  -get_user
+**authentication.js**
+Authentication.js handles the authentication of the users. The users are recognized by their user id, which is stored into a cookie and into the applications storage. The functions that are called by other modules are located inside var _public.
+
+Functions:
+  -add_to_storage(key, value)
+  -fetch_from_storage(key)
+
+Functions nested inside var _public:
+  -log_user(username)
+  -get_user()
+  -log_out_user()
+
 
 **template_module.js**
 Template_module contains the HTML-templates used in the application and the functions that are used to render them.
