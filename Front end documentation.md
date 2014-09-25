@@ -1,21 +1,24 @@
 # Folder structure
 
 <pre>
-- css
-  quiz.css
-  quiz.less
--lib
-  -modules
-    aswer_reader_module.js
-    api_module.js
-    authentication_module.js
-    template_module.js
-    view_module.js
-  quiz.js
+-build
+  -roboto
+    -...
+-css
+-js
+  -controllers
+    main_controller.js
+    quiz_controller.js
+  -directives
+    -quiz.js
+  -services 
+    -answer_formatter.js
+    -api.js
+    -authentication.js
+  app.js
 -tests
-  -lib
-    quiz_plugin_test.js
-    template_module_test.js
+  -app
+    quiz_controller_test.js
   -node_modules
     -.bin
     -karma
@@ -27,9 +30,18 @@
       -karma-chrome-launcher
       -karma-jasmine
       karma.conf.js
-  -vendor
-    -bootstrap
-      -...
-    -font-awesome
-      -...
+-vendor
+  -bootstrap
+    -...
+  -dependencies
+    -...
+  -font-awesome
+    -...
+  angular-mock.js
+gruntfile.js
+readme.md
+index.html
+karma.conf.js
+package.json
+
 </pre>
