@@ -32,13 +32,4 @@ Functions nested inside var _public:
   -log_user(username)
   -get_user()
   -log_out_user()
-
-
-**view_module.js**
-View_module handles presenting the views to the user. It uses template_module's rendering functions to achieve that.
--Functions
-  -peer_review_display
-  -quiz_authenticate_display
-  -quiz_form_display
-  -quiz_display
 </pre>
