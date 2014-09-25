@@ -1,4 +1,4 @@
-# Taulut
+# Tables
 
 ![](http://yuml.me/f43f65c9)
 
