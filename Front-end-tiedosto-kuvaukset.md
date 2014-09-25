@@ -1,7 +1,7 @@
 <pre>
 **answer_reader_module**
-Answer_reader_module lukee question- ja answer jotka sijaitsevat quiz-olioiden sisällä ja palauttavat niiden sisällä olevan tiedon. Questioneja lukevat funktiot palauttavat kysymyksen ja sen arvon. Read_answers käy läpi kaikki quizin kysymykset ja tallentaa niihin littyvät vaustaukset taulukkoon, jonka se sitten palauttaa.
--Funktiot
+Answer_reader_module reads question nad answer objects that are located inside quiz objects and returns the information that they contain. Functions that read the questions return its question field and its value fields. Read_answers iterates through all queswtions in a quiz object, adss every answer associated to the questions into a array and returns the array..
+-Fumctions
   -open_question
   -multiple_choice_question
   -checkbox_question
@@ -10,14 +10,13 @@ Answer_reader_module lukee question- ja answer jotka sijaitsevat quiz-olioiden s
 **api_module.js**
 
 **authentication_module**
-Authentication_module huolehtii käyttäjien autentikoinnista. Käyttäjä tunnistetaan käyttäjänimen perusteella,
-joka tallennetaan keksillä käyttäjän koneelle sekä sovelluksen jstorageen.
--Funktiot
+Authentication_module handles the authentication of the users. A user is recognized by its user id, which is stored into a cookie and into the applications storage.
+-Functions
   -log_user
   -get_user
 
 **template_module.js**
-Template_module sisältää sovelluksen HTML-templatet, sekä niiden renderöimiseen käytetyt funktiot.
+Template_module contains the HTML-templates used in the application and the functions that are used to render them.
 -Templatet
   -loading
   -error
@@ -28,7 +27,7 @@ Template_module sisältää sovelluksen HTML-templatet, sekä niiden renderöimi
   -text_container
   -login
   -peer_review
--Funktiot
+-Functions
   -render_loading
   -render_error
   -render_peer_review
@@ -36,9 +35,8 @@ Template_module sisältää sovelluksen HTML-templatet, sekä niiden renderöimi
   -render_login
 
 **view_module.js**
-View_module huolehtii näkymien esittämisestä käyttäjälle, johon se käyttää hyväkseen template_modulen
-renderöinti funktioita.
--Funktiot
+View_module handles presenting the views to the user. It uses template_module's rendering functions to achieve that.
+-Functions
   -peer_review_display
   -quiz_authenticate_display
   -quiz_form_display
