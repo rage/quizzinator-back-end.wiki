@@ -19,7 +19,7 @@ Public functions:
   -_public.input(quiz)
   -_public.output(quiz)
 
-**api_module.js**
+**api.js**
 
 **authentication.js**
 Authentication.js handles the authentication of the users. The users are recognized by their user id, which is stored into a cookie and into the applications storage. The functions that are called by other modules are located inside var _public.
@@ -33,25 +33,6 @@ Functions nested inside var _public:
   -get_user()
   -log_out_user()
 
-
-**template_module.js**
-Template_module contains the HTML-templates used in the application and the functions that are used to render them.
--Templatet
-  -loading
-  -error
-  -quiz_body
-  -open_question
-  -multiple_choice_question
-  -checkbox_question
-  -text_container
-  -login
-  -peer_review
--Functions
-  -render_loading
-  -render_error
-  -render_peer_review
-  -render_quiz
-  -render_login
 
 **view_module.js**
 View_module handles presenting the views to the user. It uses template_module's rendering functions to achieve that.
