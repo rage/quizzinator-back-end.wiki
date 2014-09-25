@@ -20,7 +20,7 @@ id:integer
 quiz_id:integer
 </pre>
 
-# Kontrollerit
+# Controllers
 
 ## POST /quiz
 <pre>
