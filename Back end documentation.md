@@ -5,9 +5,21 @@
 ## Quiz
 
 <pre>
-title:text
-id:integer
-</pre>
+title:
+Name of the quiz.
+items:
+The questions and the values associated with them, such as the possible choices or maximum length for the answer. It is in JSON-format.
+
+reviewable:
+Wether those that take the quiz should review each others' answers.
+
+answered:
+If someone has completed the quiz.
+
+open:
+Are the questions set to be collapsed by default in the UI.
+
+
 
 ## OpenQuestion
 
