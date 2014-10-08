@@ -1,8 +1,6 @@
 # Tables
 
-![](http://yuml.me/f43f65c9)
-
-[Muokkaa](http://yuml.me/edit/f43f65c9)
+![](https://github.com/kaint-ohtu/ohtu/blob/master/doc/tables.jpg)
 
 ## Quiz
 
