@@ -1,6 +1,10 @@
 ##answer_formatter
 <pre>
-Answer_formatter handles formatting the contents of question and answer object into a format that the other parts of the application can handle. It contains separate functions for formatting input and output. Functions that are called by other modules are nested inside the _public variable. The functions contained there use the module's formatting functions. The formatting functions for input are nested inside the inpu_formatters variable and the functions for output inside the output_formatters variable.
+Answer_formatter handles formatting the contents of question and answer object into a format that the other
+parts of the application can handle. It contains separate functions for formatting input and output.
+Functions that are called by other modules are nested inside the _public variable. The functions contained
+there use the module's formatting functions. The formatting functions for input are nested inside the
+inpu_formatters variable and the functions for output inside the output_formatters variable.
 
 Private functions:
   -basic_input_formatter(item, type)
@@ -23,7 +27,9 @@ Public functions:
 
 ##authentication.js
 <pre>
-Authentication.js handles the authentication of the users. The users are recognized by their user id, which is stored into a cookie and into the applications storage. The functions that are called by other modules are located inside var _public.
+Authentication.js handles the authentication of the users. The users are recognized by their user id, which
+is stored into a cookie and into the applications storage. The functions that are called by other modules are
+located inside var _public.
 
 Functions:
   -add_to_storage(key, value)
