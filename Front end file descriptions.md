@@ -1,3 +1,8 @@
+##quiz_controller.js
+<pre>
+Quiz_controller contains most of the front-end functionality 
+</pre>
+
 ##answer_formatter
 <pre>
 Answer_formatter handles formatting the contents of question and answer object into a format that the other
@@ -24,7 +29,15 @@ Public functions:
   -_public.output(quiz)
 </pre>
 ##api.js
+<pre>
+Api.js takes care of the communication between the front-end ant the back-end. It makes post-calls to pass
+information from the front-end to the back end and get-calls to get data from the database in the back end.
 
+Public functions:
+  -get_guiz(options)
+  -answer_quiz(options)
+  -send_peer_review(options)
+</pre>
 ##authentication.js
 <pre>
 Authentication.js handles the authentication of the users. The users are recognized by their user id, which
