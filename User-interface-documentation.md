@@ -3,89 +3,86 @@
 The files for the UI are located in /src/main/webapp/assets/ within the othu project.
 </pre>
 
-##Files and functions
+#Files and functions
 
-##Controllers
+#Controllers
 
-#Create_quiz_controller
+##Create_quiz_controller
 <pre>
 
 </pre>
 
-#Edit_quiz_controller
+##Edit_quiz_controller
 <pre>
 
 </pre>
 
-#Image_controller
+##Image_controller
 <pre>
 
 </pre>
 
-#Manage_quiz_controller
+##Manage_quiz_controller
 <pre>
 
 </pre>
 
-#Quiz_answers_controller
+##Quiz_answers_controller
 <pre>
 
 </pre>
 
-#Quiz_default_answers_controller
+##Quiz_default_answers_controller
 <pre>
 
 </pre>
 
-#Quiz_list_controller
+##Quiz_list_controller
 <pre>
 
 </pre>
 
-#Reviews_controller
+##Reviews_controller
 <pre>
 
 </pre>
 
-#Share_quiz_controller
+##Share_quiz_controller
 <pre>
 
 </pre>
 
-##Directives
+#Directives
+
+##Higlight
 <pre>
 
 </pre>
 
-#Higlight
+##Highlighter
 <pre>
 
 </pre>
 
-#Highlighter
+##Input_image
 <pre>
 
 </pre>
 
-#Input_image
+##Share_quiz
 <pre>
 
 </pre>
 
-#Share_quiz
+##Sortable
 <pre>
 
 </pre>
 
-#Sortable
-<pre>
+#Services
 
-</pre>
+##Answer_formatter
 
-##Services
+##Quiz_api_service
 
-#Answer_formatter
-
-#Quiz_api_service
-
-##Views
+#Views
