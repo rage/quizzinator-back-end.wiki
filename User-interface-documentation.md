@@ -1,6 +1,7 @@
 ##Location in project
 <pre>
-The files for the UI are located in /src/main/webapp/assets/ within the othu project.
+The files for the UI are located in /src/main/webapp/assets/ within the othu
+project.
 </pre>
 
 #Files and functions
