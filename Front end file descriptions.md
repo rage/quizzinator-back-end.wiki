@@ -14,13 +14,14 @@ Handels the creation of new quizes. Is the controller for the view new.html.
 
 ##edit_quiz_controller
 <pre>
-Handels the editing of existing quizes. Is the controller for the view edit.html. 
+Handels the editing of existing quizes. Is the controller for the view
+edit.html. 
 </pre>
 
 ##image_controller
 <pre>
-Handles sending images to the back end with POST-calls and getting them with GET-calls. Is
-the controller for the image.html widget.
+Handles sending images to the back end with POST-calls and getting them
+with GET-calls. Is the controller for the image.html widget.
 </pre>
 
 ##manage_quiz_controller
@@ -30,32 +31,35 @@ the controller for the image.html widget.
 
 ##quiz_answers_controller
 <pre>
-Handles getting the answers given by the users for the quizes from the back end and removing existing
-answers. Is the controller for the view quiz_answers.html.
+Handles getting the answers given by the users for the quizes from the
+back end and removing existing answers. Is the controller for the view
+quiz_answers.html.
 </pre>
 
 ##quiz_default_answers_controller
 <pre>
-Handles creating default answers for quizes so the first user who answers the quiz can see and review
-an existing answer. Is the controller for the view default_answers.html.
+Handles creating default answers for quizes so the first user who
+answers the quiz can see and review an existing answer. Is the
+controller for the view default_answers.html.
 </pre>
 
 ##quiz_list_controller
 <pre>
-Handles cloning existing quizes. The clonin is done by creating a quiz that is otherwise identical
-to the cloned quiz except that it has a different id.
+Handles cloning existing quizes. The clonin is done by creating a
+quiz that is otherwise identical to the cloned quiz except that it
+has a different id.
 </pre>
 
 ##reviews_controller
 <pre>
-Handles getting peer reviews given to the users and up- or downvoting them. Is the controller for the view
-reviews.html.
+Handles getting peer reviews given to the users and up- or downvoting
+them. Is the controller for the view reviews.html.
 </pre>
 
 ##share_quiz_controller
 <pre>
-Exists only to pass the quiz id and the URL for the API so the view share.html can show them to
-the user.
+Exists only to pass the quiz id and the URL for the API so the view
+share.html can show them to the user.
 </pre>
 
 #Directives
