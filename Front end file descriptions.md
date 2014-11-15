@@ -1,7 +1,7 @@
 #Overview
 <pre>
-The front end code can be found in src/main/webapp/assets from the project root. The actual Javascript
-files can be found from the path src/main/webapp/assets/js/app.
+The front end code can be found in src/main/webapp/assets from the project root. 
+The actual Javascript files can be found from the path src/main/webapp/assets/js/app.
 </pre>
 
 #Controllers
