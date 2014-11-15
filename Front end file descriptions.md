@@ -6,6 +6,9 @@ src/main/webapp/assets/js/app.
 </pre>
 
 #Controllers
+<pre>
+The controllers can be found in src/main/webapp/assets/js/app/controllers
+</pre>
 
 ##create_quiz_controller
 <pre>
