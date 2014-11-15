@@ -1,55 +1,74 @@
-##quiz_controller.js
+#Overview
 <pre>
-Quiz_controller contains most of the front-end functionality 
+The front end code can be found in src/main/webapp/assets from the project root. The actual Javascript
+files can be found from the path src/main/webapp/assets/js/app.
 </pre>
+
+#Controllers
+
+##create_quiz_controller
+<pre>
+Handels the creation of new quizes. Is the controller for the view new.html.
+</pre>
+
+##edit_quiz_controller
+<pre>
+Handels the editing of existing quizes. Is the controller for the view edit.html. 
+</pre>
+
+##image_controller
+<pre>
+Handles sending images to the back end with POST-calls and getting them with GET-calls. Is
+the controller for the image.html widget.
+</pre>
+
+##manage_quiz_controller
+<pre>
+
+</pre>
+
+##quiz_answers_controller
+<pre>
+Handles getting the answers given by the users for the quizes from the back end and removing existing
+answers. Is the controller for the view quiz_answers.html.
+</pre>
+
+##quiz_default_answers_controller
+<pre>
+Handles creating default answers for quizes so the first user who answers the quiz can see and review
+an existing answer. Is the controller for the view default_answers.html.
+</pre>
+
+##quiz_list_controller
+<pre>
+Handles cloning existing quizes. The clonin is done by creating a quiz that is otherwise identical
+to the cloned quiz except that it has a different id.
+</pre>
+
+##reviews_controller
+<pre>
+Handles getting peer reviews given to the users and up- or downvoting them. Is the controller for the view
+reviews.html.
+</pre>
+
+##share_quiz_controller
+<pre>
+Exists only to pass the quiz id and the URL for the API so the view share.html can show them to
+the user.
+</pre>
+
+#Directives
+<pre>
+
+</pre>
+
+#Services
 
 ##answer_formatter
 <pre>
-Answer_formatter handles formatting the contents of question and answer object into a format that the other
-parts of the application can handle. It contains separate functions for formatting input and output.
-Functions that are called by other modules are nested inside the _public variable. The functions contained
-there use the module's formatting functions. The formatting functions for input are nested inside the
-inpu_formatters variable and the functions for output inside the output_formatters variable.
 
-Private functions:
-  -basic_input_formatter(item, type)
-  -var input_formatters {
-    -open_question(item)
-    -checkbox_question(item)
-    -multiple_choice_question(item)
-    -test_container(item) }
-  -basic_output_formatter(item)
-  -var output_formatters {
-    -open_question(item)
-    -checkbox_question(item)
-    -multiple_choice_question(item) }
-
-Public functions:
-  -_public.input(quiz)
-  -_public.output(quiz)
 </pre>
-##api.js
-<pre>
-Api.js takes care of the communication between the front-end ant the back-end. It makes post-calls to pass
-information from the front-end to the back end and get-calls to get data from the database in the back end.
 
-Public functions:
-  -get_guiz(options)
-  -answer_quiz(options)
-  -send_peer_review(options)
-</pre>
-##authentication.js
-<pre>
-Authentication.js handles the authentication of the users. The users are recognized by their user id, which
-is stored into a cookie and into the applications storage. The functions that are called by other modules are
-located inside var _public.
+##quiz_api_service
 
-Functions:
-  -add_to_storage(key, value)
-  -fetch_from_storage(key)
-
-Functions nested inside var _public:
-  -log_user(username)
-  -get_user()
-  -log_out_user()
-</pre>
+#Views
