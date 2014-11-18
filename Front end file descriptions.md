@@ -67,7 +67,8 @@ share.html can show them to the user.
 
 #Directives
 <pre>
-Directives used in the HTML-pages are located in src/main/webapp/assets/js/app/directives.
+Directives used in the HTML-pages are located in
+src/main/webapp/assets/js/app/directives.
 </pre>
 
 #Services
@@ -82,8 +83,8 @@ Services are located in src/main/webapp/assets/js/app/services.
 
 ##quiz_api_service
 <pre>
-Contains functions for making HTTP GET and POST calls. The functions are used by functions belonging
-to the controllers.
+Contains functions for making HTTP GET and POST calls. The functions are used
+by functions belonging to the controllers.
 </pre>
 
 #Views
