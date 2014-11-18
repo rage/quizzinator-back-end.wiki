@@ -89,5 +89,10 @@ by functions belonging to the controllers.
 
 #Views
 <pre>
-
+The HTML views are located in src/main/webapp/assets/js/app/services.
+The views folder contains two other folders: quiz and widgets.
+The quiz folder contains views for different operations, such as
+creating or editing a quiz. The widgets folder contains HTML files
+for the components that quizes consists of, such as different
+question types.
 </pre>
