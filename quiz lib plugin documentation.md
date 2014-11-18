@@ -1,8 +1,8 @@
 ##Overview
 <pre>
 Here is the documentation for the quiz-lib project. The project can be found
-in https://github.com/kaint-ohtu/quiz-lib. The purpose of the plugin is to offer
-the functionality for users to answer the quizes created with the ohtu
+in https://github.com/kaint-ohtu/quiz-lib. The purpose of the plugin is to
+offer the functionality for users to answer the quizes created with the ohtu
 application. 
 </pre>
 
