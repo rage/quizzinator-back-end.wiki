@@ -1,5 +1,8 @@
 #Overview
 <pre>
+Here is the documentation for the front end/user interface code in the
+ohtu project.
+
 The front end code can be found in src/main/webapp/assets from the project
 root. The actual Javascript files can be found from the path 
 src/main/webapp/assets/js/app.
