@@ -39,8 +39,8 @@ answerImproveStart:
 The date when improving one's answer becomes possible.
 
 answerImproveDeadline:
-Deadline for improving one's answer. After deadline has passed answering becomes
-impossible.
+Deadline for improving one's answer. After deadline has passed answering
+becomes impossible.
 </pre>
 
 ##QuizAnswers
