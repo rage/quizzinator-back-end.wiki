@@ -9,8 +9,8 @@ title:
 Name of the quiz.
 
 items:
-An array containing the questions and the values associated with them and other
-widegts such as peer revies or code samples.
+An array containing the questions and the values associated with them and
+other widegts such as peer revies or code samples.
 
 reviewRounds:
 How many times user givs reviews after answering the quiz.
