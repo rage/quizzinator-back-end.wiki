@@ -45,7 +45,85 @@ becomes impossible.
 
 ##QuizAnswers
 <pre>
+user:
+The userhash of the user that answered the question.
 
+username:
+The username of the user that answered the question.
+
+ip:
+
+url:
+
+answer:
+Array containing the answers to a quiz.
+
+reviewCount:
+How many times this answer has been reviewed.
+
+placeholder:
+whether or not this answer is a placeholder.
+
+answerDate:
+The date this answer was given.
+</pre>
+
+##PeerReview
+<pre>
+review:
+Contents of the review.
+
+reviewCount:
+How many times this peer review has been reviewed.
+</pre>
+
+##ReviewRating
+<pre>
+rating:
+Sum of the ratings given to the review. A positive rating adds 1 and a
+negative rating subtracts one. It is possigle for rating to be negative.
+</pre>
+
+##User
+<pre>
+hash:
+Hash calculated from user's username.
+
+name:
+Username
+</pre>
+
+##ClickData
+<pre>
+saveTime:
+Time when the clickData was written to memory.
+
+clickTime:
+Time when the click was made.
+
+element:
+Name of the element that was clicked.
+
+action:
+
+value:
+
+childElement:
+</pre>
+
+##fileObject
+<pre>
+name:
+Name of the file.
+
+mediaType:
+The type of the file.
+
+size:
+The file size.
+
+content:
+The data contained in the file.
 </pre>
 
 # Controllers
