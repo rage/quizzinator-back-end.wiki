@@ -1,6 +1,6 @@
 # Tables
 
-![](https://github.com/kaint-ohtu/ohtu/blob/development/doc/tables.jpg)
+![](https://github.com/kaint-ohtu/ohtu/blob/development/doc/ohtu-taulut2.jpg)
 
 ## Quiz
 
