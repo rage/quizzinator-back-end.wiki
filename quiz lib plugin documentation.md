@@ -13,21 +13,21 @@ application.
 ##Main_controller
 <pre>
 Main_controller is the outermost controller in the plugin, its scope is
-visible to all other controllers. Main controller's scope contains username, meta
-information concerning the quiz (different deadlines, if the user has answered the
-quiz already) and url to where the quiz can be found. The url can be set in
-index.html, which can be found in the project root.
+visible to all other controllers. Main controller's scope contains username,
+meta information concerning the quiz (different deadlines, if the user has
+answered the quiz already) and url to where the quiz can be found. The url
+can be set in index.html, which can be found in the project root.
   
 </pre>
 
 ##Quiz_controller
 <pre>
-Quiz-controller handles logging in and out, viewing quiz to the user, answering
-the quiz and logging and sending events to the back end in certain intervals.
-It is also responsible for selecting which quiz to get and getting it.
-The quiz is selected by giving the numerical id of desired quiz to
-the quiz_controllers init function as a parameter. The parameter can be set
-in index.html.
+Quiz-controller handles logging in and out, viewing quiz to the user,
+answering the quiz and logging and sending events to the back end in
+certain intervals. It is also responsible for selecting which quiz to
+get and getting it. The quiz is selected by giving the numerical id of
+desired quiz to the quiz_controllers init function as a parameter. The
+parameter can be set in index.html.
 </pre>
 
 ##Peer_review_controller
@@ -42,14 +42,15 @@ when the quiz is created.
 
 ##Peer_review_viewer_controller
 <pre>
-Peer_review_viewer_controller is the controller for the peer_reviews.html widget.
-Peer_review_viewer_controller fetches peer reviews other users have given and
-then shows those to the user. User can then rate them by clicking the thumb up or
-thumb down buttons under each peer review. Buttons can be clicked multiple times,
-but the sequential clicks replace the previous ratings. For example if user
-rates a peer review positively at first he can change it into a negative later.
-Clicking the same button more than once has no effect. The number of reviews that
-are shown is set at the creation of the quiz.
+Peer_review_viewer_controller is the controller for the peer_reviews.html
+widget. Peer_review_viewer_controller fetches peer reviews other users have
+given and then shows those to the user. User can then rate them by clicking
+the thumb up or thumb down buttons under each peer review. Buttons can be
+clicked multiple times, but the sequential clicks replace the previous
+ratings. For example if user rates a peer review positively at first he can
+change it into a negative later. Clicking the same button more than once has
+no effect. The number of reviews that are shown is set at the creation of the
+quiz.
 </pre>
 
 ##Reviews_controller
