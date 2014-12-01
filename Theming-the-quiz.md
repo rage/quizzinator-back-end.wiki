@@ -59,6 +59,24 @@ Link color when hovering inside the quiz
 
 <tr>
 <td>
+@quiz_max_width
+</td>
+<td>
+Maximum width of the quiz
+</td>
+</tr>
+
+<tr>
+<td>
+@quiz_border_color
+</td>
+<td>
+Border color of the quiz
+</td>
+</tr>
+
+<tr>
+<td>
 @quiz_background_color
 </td>
 <td>
