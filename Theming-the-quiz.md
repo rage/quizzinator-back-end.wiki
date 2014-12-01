@@ -138,3 +138,7 @@ Font color of all the default buttons inside the quiz
 </td>
 </tr>
 </table>
+
+### Not enough?
+
+Feel free to make any other changes in the <code>quiz.less</code> file.
