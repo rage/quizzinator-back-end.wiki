@@ -113,7 +113,7 @@ Background color of all the primary buttons inside the quiz
 
 <tr>
 <td>
-@default_button_font_color
+@primary_button_font_color
 </td>
 <td>
 Font color of all the default buttons inside the quiz
