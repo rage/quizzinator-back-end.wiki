@@ -11,12 +11,112 @@ The easiest way to them your quiz is by changing the values of the less-variable
 <th>Variable name</th>
 <th>Description</th>
 </tr>
+
 <tr>
 <td>
 @font_family
 </td>
 <td>
 Font family inside the quiz
+</td>
+</tr>
+
+<tr>
+<td>
+@font_size
+</td>
+<td>
+Font size inside the quiz
+</td>
+</tr>
+
+<tr>
+<td>
+@font_color
+</td>
+<td>
+Font color inside the quiz
+</td>
+</tr>
+
+<tr>
+<td>
+@link_color
+</td>
+<td>
+Link color inside the quiz
+</td>
+</tr>
+
+<tr>
+<td>
+@link_color_hover
+</td>
+<td>
+Link color when hovering inside the quiz
+</td>
+</tr>
+
+<tr>
+<td>
+@quiz_background_color
+</td>
+<td>
+Background color of the quiz
+</td>
+</tr>
+
+<tr>
+<td>
+@quiz_title_background_color
+</td>
+<td>
+Background color of the quiz title
+</td>
+</tr>
+
+<tr>
+<td>
+@quiz_title_font_color
+</td>
+<td>
+Font color of the quiz title
+</td>
+</tr>
+
+<tr>
+<td>
+@default_button_background_color
+</td>
+<td>
+Background color of all the default buttons inside the quiz
+</td>
+</tr>
+
+<tr>
+<td>
+@default_button_font_color
+</td>
+<td>
+Font color of all the default buttons inside the quiz
+</td>
+</tr>
+
+<tr>
+<td>
+@primary_button_background_color
+</td>
+<td>
+Background color of all the primary buttons inside the quiz
+</td>
+</tr>
+
+<tr>
+<td>
+@default_button_font_color
+</td>
+<td>
+Font color of all the default buttons inside the quiz
 </td>
 </tr>
 </table>
