@@ -142,3 +142,7 @@ Font color of all the default buttons inside the quiz
 ### Not enough?
 
 Feel free to make any other changes in the <code>quiz.less</code> file.
+
+## Template files
+
+Template files are located in the <code>views</code> folder in the quiz-lib sources (https://github.com/kaint-ohtu/quiz-lib/tree/master/js/views). In the the root of the folder are the most common template files, in the <code>widgets</code> folder are templates for the widgets and <code>answers</code> folder templates for the answers.
