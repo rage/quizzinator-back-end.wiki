@@ -6,6 +6,10 @@ The easiest way to them your quiz is by changing the values of the less-variable
 
 <table>
 <tr>
+<th>Variable name</th>
+<th>Description</th>
+</tr>
+<tr>
 <td>
 @font_family
 </td>
