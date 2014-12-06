@@ -127,7 +127,109 @@ The data contained in the file.
 </pre>
 
 # Controllers
+<pre>
+Controllers listen certain paths and then call services or repositories
+to perform database operation according to the received HTTP calls.
+</pre>
 
+##EventDataController
+<pre>
+Controller Responsible for path events/. Handles sending and recieving event
+data.
+</pre>
+
+##ImageController
+<pre>
+Listens to path images/, handles calls related to up- and downloading images.
+</pre>
+
+##IndexController
+<pre>
+
+</pre>
+
+##PeerReviewController
+<pre>
+Listens to various different paths. Handles recieving and sending information
+concerning peer reviews. This includes the reviews themselves, answers for
+reviewing and deciding which users have higher probability to recieve peer
+reviews.
+</pre>
+
+##Plugincontroller
+<pre>
+
+</pre>
+
+##PointController
+<pre>
+
+</pre>
+
+##QuizAnswerController
+<pre>
+Is responsible for recieving, sending and deleting answers to quisez.
+It is also responsible for returning a list of users that have answered
+the quiz.
+</pre>
+
+##QuizController
+<pre>
+Is responsible for creating, editing and returning quizes. It is also
+responsible for handling placeholder answers and returning user data.
+</pre>
+
+#Domains
+<pre>
+Domains are classes that have their own repository(database table).
+</pre>
+
+##EventData
+<pre>
+Domain representing events that are consequence of user actions,
+such as clicking a button, when users answer the quizes.
+</pre>
+
+##FileObject
+<pre>
+Domain for saving pictures into the database.
+</pre>
+
+##PeerReview
+<pre>
+Domain for reviews that the users give to each others answers.
+</pre>
+
+#Models
+<pre>
+Models are classes for objects that contain information, but do
+not have their own repositories and thus are not saved in the
+database. Instead they are composed from information gathered from 
+different repositories.
+</pre>
+
+##EventDataModel
+<pre>
+
+</pre>
+
+##NewAnswerResponseModel
+<pre>
+
+</pre>
+
+##QuizPointModel
+<pre>
+
+</pre>
+
+UserDataModel
+<pre>
+Model containing username, the number of answers given and wether
+the user has improved his answer after recieving a peer review.
+User data is implicitly connected to one quiz, because of the
+way the data is collected from the repositories.
+</pre>
 ## POST /quiz
 <pre>
 {
