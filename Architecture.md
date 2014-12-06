@@ -15,7 +15,12 @@ is required to use them. The tables are implemented with Spring's
 JpaRepository.
 
 Each repository is connected to a domain which describes the object
-stored into the repository.
+stored into the repository. There are also models that can contain
+information from different domains to be used by some methods that
+require specific information that is not located in a single
+repository or domain. Model objects are created by collecting the
+required information from the relevant repositories and saving it into
+the model object.
 
 Controllers perform GET/POST operations. Simpe operations are done
 directly to the relevant repository, but for more complex operations
