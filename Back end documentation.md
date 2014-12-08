@@ -145,7 +145,7 @@ Listens to path images/, handles calls related to up- and downloading images.
 
 ##IndexController
 <pre>
-
+Returns Ohtu's frontpage's address.
 </pre>
 
 ##PeerReviewController
@@ -163,7 +163,11 @@ reviews.
 
 ##PointController
 <pre>
-
+Allows admin to check which users have answered the quiz, how many times
+they have answered, how many times they have reviewed other users' answers
+and how their reviews have been rated. When queried by user name data for
+that single user is returned in form of UserPointModel, and when queried
+by quiz the data is returned in the form of QuizPointModel.
 </pre>
 
 ##QuizAnswerController
@@ -205,22 +209,28 @@ Domain for reviews that the users give to each others answers.
 Models are classes for objects that contain information, but do
 not have their own repositories and thus are not saved in the
 database. Instead they are composed from information gathered from 
-different repositories.
+different repositories and formatted into a form in that certain methods
+can use.
 </pre>
 
 ##EventDataModel
 <pre>
-
+EventDataModel is the form in which the front end sends the event data for the
+back end. It is reformatted by the EventDataService into a form that can be saved
+into the EventDataRepository.
 </pre>
 
 ##NewAnswerResponseModel
 <pre>
-
+Model for when the user makes a new answer to the quiz. It is used by QuizService's
+submit answer and contains less information than the domain QuizAnswer.
 </pre>
 
 ##QuizPointModel
 <pre>
-
+This model is used by point service, it contains the quiz, list of
+users that have answered it, list of users that have reviewed other
+user's answer and list of users that have rated other user's review.
 </pre>
 
 ##UserDataModel
@@ -229,6 +239,14 @@ Model containing username, the number of answers given and wether
 the user has improved his answer after recieving a peer review.
 User data is implicitly connected to one quiz, because of the
 way the data is collected from the repositories.
+</pre>
+
+##UserPointModel
+<pre>
+This model is used by PointService it contains user's username,
+how many times the user has answered the quiz, how many times
+the user has reviewed other users' answers and how many times the
+user has rated other users' reviews.
 </pre>
 ## POST /quiz
 <pre>
