@@ -223,7 +223,7 @@ different repositories.
 
 </pre>
 
-UserDataModel
+##UserDataModel
 <pre>
 Model containing username, the number of answers given and wether
 the user has improved his answer after recieving a peer review.
