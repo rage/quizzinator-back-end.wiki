@@ -7,10 +7,13 @@ application.
 
 #Adding a quiz to your website
 
+##Include the filess
+
 Add these inside your <code>HEAD<code>-tag:
 
 ```
-<link rel="stylesheet" href="vendor/font-awesome/css/font-awesome.min.css">
+<!-- Font awesome for the icons -->
+<link href="//maxcdn.bootstrapcdn.com/font-awesome/4.2.0/css/font-awesome.min.css" rel="stylesheet">
 
 <link rel="stylesheet" href="API_URL/assets/css/quiz-plugin.min.css">
 
