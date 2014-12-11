@@ -141,7 +141,7 @@ Font color of all the default buttons inside the quiz
 
 ## Not enough?
 
-Feel free to make any other changes in the <code>quiz.less</code> file.
+Feel free to make any other changes in the <code>quiz.less</code> file. Remember to compile the less-file by running <code>grunt</code>.
 
 # Template files
 
