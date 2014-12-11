@@ -7,7 +7,16 @@ application.
 
 #Adding a quiz to your website
 
+Add these inside your <code>HEAD<code>-tag:
 
+```
+<link rel="stylesheet" href="vendor/font-awesome/css/font-awesome.min.css">
+
+<link rel="stylesheet" href="API_URL/assets/css/quiz-plugin.min.css">
+
+<script src="API_URL/assets/js/quiz-plugin.min.js"></script>
+```
+Change the <code>API_URL</code> depending on in which url the Quiznator application can be found.
 
 #Developing
 
