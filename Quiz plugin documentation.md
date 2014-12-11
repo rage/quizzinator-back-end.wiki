@@ -9,7 +9,7 @@ application.
 
 ##Include the files
 
-Add these inside your <code>head<code>-tag:
+Add these inside your <code>head</code>-tag:
 
 ```
 <!-- Font awesome for the icons -->
