@@ -1,10 +1,10 @@
-## Less-variables
+# Less-variables
 
 The easiest way to them your quiz is by changing the values of the less-variables defined in the <code>css/quiz.less</code> file in the quiz-lib sources (https://github.com/kaint-ohtu/quiz-lib/blob/master/css/quiz.less).
 
 <strong>Heads up! You need to compile the <code>quiz.less</code> file into the <code>build/quiz.min.css</code> file to see the changes you've made. The easiest way to do it is to run <code>grunt</code> in the root of the <code>quiz-lib</code> folder.</strong>
 
-### Variables
+## Variables
 
 <table>
 <tr>
@@ -139,10 +139,10 @@ Font color of all the default buttons inside the quiz
 </tr>
 </table>
 
-### Not enough?
+## Not enough?
 
 Feel free to make any other changes in the <code>quiz.less</code> file.
 
-## Template files
+# Template files
 
 Template files are located in the <code>views</code> folder in the quiz-lib sources (https://github.com/kaint-ohtu/quiz-lib/tree/master/js/views). In the the root of the folder are the most common template files, in the <code>widgets</code> folder are templates for the widgets and <code>answers</code> folder templates for the answers.
