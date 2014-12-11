@@ -46,6 +46,25 @@ Change the <code>QUIZ_ID</code> to be the id of your quiz.
 ```
 Change the <code>QUIZ_ID</code> like you did before.
 
+#License
+
+MIT
+
+##Third party licenses
+
+| Component | License |
+| ----------- | -------- |
+| AngularJS   | MIT      |
+| Bootstrap   | MIT      |
+| Font Awesome | SIL OFL 1.1 |
+| Font Awesome code | MIT |
+| highlight.js | BSD |
+| jQuery | MIT |
+| jStorage | Unlicense |
+| lz-string | WTFPL |
+| Raphaël | MIT |
+| Raphael SketchPad | MIT |
+
 #Developing
 
 ##Installing the dependencies
