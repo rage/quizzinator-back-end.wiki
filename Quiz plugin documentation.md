@@ -35,10 +35,9 @@ Change the <code>API_URL</code> like you did before.
 ##Add a quiz
 
 ```
-<div ng-controller="QuizController" ng-init="init({ 'id': 1 })" quiz>
-        <div ng-include="view"></div>
-</div>
+<div ng-controller="QuizController" ng-init="init({ 'id': QUIZ_ID })" quiz><div ng-include="view"></div></div>
 ```
+Change the <code>QUIZ_ID</code> to be the id of your quiz.
 
 #Developing
 
