@@ -10,7 +10,7 @@ application.
 
 #Controllers
 
-##Main_controller
+##MainController
 <pre>
 Main_controller is the outermost controller in the plugin, its scope is
 visible to all other controllers. Main controller's scope contains username,
@@ -20,7 +20,7 @@ can be set in index.html, which can be found in the project root.
   
 </pre>
 
-##Quiz_controller
+##QuizController
 <pre>
 Quiz-controller handles logging in and out, viewing quiz to the user,
 answering the quiz and logging and sending events to the back end in
@@ -30,7 +30,7 @@ desired quiz to the quiz_controllers init function as a parameter. The
 parameter can be set in index.html.
 </pre>
 
-##Peer_review_controller
+##PeerReviewController
 <pre>
 Peer_review_controller is responsible for fetching and viewing answers other
 users have given and then sending the reviews that the current user gives
@@ -40,7 +40,7 @@ the user chooses a answer and gives it a review. The number of rounds is set
 when the quiz is created.
 </pre>
 
-##Peer_review_viewer_controller
+##PeerReviewViewerController
 <pre>
 Peer_review_viewer_controller is the controller for the peer_reviews.html
 widget. Peer_review_viewer_controller fetches peer reviews other users have
@@ -53,7 +53,7 @@ no effect. The number of reviews that are shown is set at the creation of the
 quiz.
 </pre>
 
-##Reviews_controller
+##ReviewsController
 <pre>
 Reviews_controller fetches and shows peer reviews given to the user for the
 current quiz. The peer reviews can also be rated in the in the same way as
@@ -68,9 +68,17 @@ shows every peer review the user has recieved.
 
 #Services
 
-##Answer_formatter
+##AnswerFormatter
 <pre>
 
 </pre>
+## API
+<pre>
+</pre>
+## Authentication
+<pre>
+</pre>
+## Auth
+<pre></pre>
 #Views
 All templates are in the <code>views</code>-folder. Most common files are in the root of the folder. In the <code>widgets</code> folder there are templates for displaying the widgets (f.e. open question, multiple choice question) in the quiz and in the <code>answers</code> folders there are templates for displaying the answers to these widgets.
