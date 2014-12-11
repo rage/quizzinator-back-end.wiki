@@ -5,8 +5,11 @@ in https://github.com/kaint-ohtu/quiz-lib. The purpose of the plugin is to
 offer the functionality for users to answer the quizes created with the ohtu
 application. 
 
+#Adding a quiz to your website
 
-#Getting started
+
+
+#Developing
 
 ##Installing the dependencies
 
