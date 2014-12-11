@@ -14,6 +14,8 @@ Run <code>npm install</code> in the root of the plugin to install all the depend
 
 ##Developing with Grunt
 
+Run <code>grunt</code> to run the default task descriped in the <code>Gruntfile.js</code>. Other tasks are <code>template-cache</code> (for caching the templates) and <code>build</code> for uglifying the js-files, compiling less files and caching the templates. Default tasks performs the same tasks, including <code>watch</code>.
+
 ##Running the tests with Karma
 
 Run <code>karma start</code> in the root of the plugin (after installing the dependencies of course).
