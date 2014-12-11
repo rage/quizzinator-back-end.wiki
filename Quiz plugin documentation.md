@@ -39,6 +39,13 @@ Change the <code>API_URL</code> like you did before.
 ```
 Change the <code>QUIZ_ID</code> to be the id of your quiz.
 
+##Add a peer review form
+
+```
+<div ng-controller="PeerReviewController" ng-init="init({ 'id': QUIZ_ID })" quiz><div ng-include="view"></div></div>
+```
+Change the <code>QUIZ_ID</code> like you did before.
+
 #Developing
 
 ##Installing the dependencies
