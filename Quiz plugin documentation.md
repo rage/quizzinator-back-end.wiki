@@ -1,4 +1,4 @@
-##Overview
+#Overview
 <pre>
 Here is the documentation for the quiz-lib project. The project can be found
 in https://github.com/kaint-ohtu/quiz-lib. The purpose of the plugin is to
@@ -6,7 +6,17 @@ offer the functionality for users to answer the quizes created with the ohtu
 application. 
 </pre>
 
-#Files
+#Getting started
+
+##Installing the dependencies
+
+Run <code>npm install</code> in the root of the plugin to install all the dependecies.
+
+##Developing with Grunt
+
+##Running the tests with Karma
+
+Run <code>karma start</code> in the root of the plugin (after installing the dependencies of course).
 
 #Controllers
 
