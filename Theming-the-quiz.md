@@ -141,10 +141,12 @@ Font color of all the default buttons inside the quiz
 
 ## Not enough?
 
-Feel free to make any other changes in the <code>quiz.less</code> file. Remember to compile the less-file by running <code>grunt</code>.
+Feel free to make any other changes in the <code>quiz.less</code> file. 
+
+**Remember to compile the less-file by running <code>grunt</code>.**
 
 # Template files
 
 Template files are located in the <code>views</code> folder in the quiz-lib sources (https://github.com/kaint-ohtu/quiz-lib/tree/master/js/views). In the the root of the folder are the most common template files, in the <code>widgets</code> folder are templates for the widgets and <code>answers</code> folder templates for the answers.
 
-**Remember to run <code>grunt template-cache</code> after changing the files to write the templates to the template cache**
+**Remember to run <code>grunt template-cache</code> after changing the files to write the templates to the template cache.**
