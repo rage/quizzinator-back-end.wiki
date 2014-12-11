@@ -7,9 +7,9 @@ application.
 
 #Adding a quiz to your website
 
-##Include the filess
+##Include the files
 
-Add these inside your <code>HEAD<code>-tag:
+Add these inside your <code>head<code>-tag:
 
 ```
 <!-- Font awesome for the icons -->
@@ -19,7 +19,26 @@ Add these inside your <code>HEAD<code>-tag:
 
 <script src="API_URL/assets/js/quiz-plugin.min.js"></script>
 ```
+
 Change the <code>API_URL</code> depending on in which url the Quiznator application can be found.
+
+##Set up the application
+
+Change your <code>body</code>-tag like this:
+
+```
+<body ng-app="QuizApp" ng-controller="MainController" ng-init="init({ 'api': 'API_URL' })" ...>
+```
+
+Change the <code>API_URL</code> like you did before.
+
+##Add a quiz
+
+```
+<div ng-controller="QuizController" ng-init="init({ 'id': 1 })" quiz>
+        <div ng-include="view"></div>
+</div>
+```
 
 #Developing
 
