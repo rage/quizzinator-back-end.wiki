@@ -91,8 +91,8 @@ shows every peer review the user has recieved.
 <pre>
 </pre>
 ## Auth
-<pre>
+
 Basic authentication plugin, which can be called outside the controllers to login and logout users. Login a user by calling <code>Auth.login('nameOfTheUser')</code> and logout the user by calling <code>Auth.logout()</code>.
-</pre>
+
 #Views
 All templates are in the <code>views</code>-folder. Most common files are in the root of the folder. In the <code>widgets</code> folder there are templates for displaying the widgets (f.e. open question, multiple choice question) in the quiz and in the <code>answers</code> folders there are templates for displaying the answers to these widgets.
