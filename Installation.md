@@ -36,3 +36,10 @@ on line 16 in ng-init="init({ 'api' : [URL]})" with the url where the back end
 is located. Similarly you will need to replace the id on line 18 with the
 current quiz id of the quiz you want to be shown in the form.
 </pre>
+
+##Starting the application
+<pre>
+To run the application you need to run "mvn spring-boot:run" on ohtu's project
+root on terminal or on command prompt. You also must not close that process, or
+the application ceases to work.
+</pre>
