@@ -33,6 +33,6 @@ installing everything run grunt on those locations. And Lastly yuo need to run
 <pre>
 To add the answer form to a webpage you need to replace the current url
 on line 16 in ng-init="init({ 'api' : [URL]})" with the url where the back end
-is located. Similarly you will need to replace the id on line 18 with the current
-quiz id of the quiz you want to be shown in the form.
+is located. Similarly you will need to replace the id on line 18 with the
+current quiz id of the quiz you want to be shown in the form.
 </pre>
