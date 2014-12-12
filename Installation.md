@@ -40,6 +40,6 @@ current quiz id of the quiz you want to be shown in the form.
 ##Starting the application
 <pre>
 To run the application you need to run "mvn spring-boot:run" on ohtu's project
-root on terminal or on command prompt. You also must not close that process, or
-the application ceases to work.
+root on terminal or on command prompt. You also must not close that process,
+or the application ceases to work.
 </pre>
