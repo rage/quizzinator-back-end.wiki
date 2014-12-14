@@ -3,13 +3,17 @@
 Here is the documentation for the front-end and user interface code in the
 ohtu project.
 
-The front-end code can be found in <code>src/main/webapp/assets</cdoe> from the project
+The front-end code can be found in <code>src/main/webapp/assets</code> from the project
 root. The actual Javascript files can be found from the path 
 <code>src/main/webapp/assets/js/app</code>.
 
 #Development
 
+##Grunt
 
+The <code>Gruntfile.js</code> is located in the root of the <code>assets</code> folder. The default task runs <code>uglify</code>, <code>less</code>, <code>cssmin</code> and <code>watch</code>. Run the default task by executing <code>grunt</code> in the <code>assets</code> folder.
+
+##Tests
 
 #Controllers
 
