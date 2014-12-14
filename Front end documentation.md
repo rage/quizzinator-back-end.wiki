@@ -38,67 +38,58 @@ with GET-calls. Is the controller for the image widget and its template can be f
 #ManageQuizController
 Holds are widget (like open question, multiple choice question etc.) information and their manipulation functions. It is the parent controller of <code>CreateQuizController</code> and <code>EditQuizController</code>.
 
-##quiz_answers_controller
-<pre>
+##QuizAnswersController
 Handles getting the answers given by the users for the quizes from the
 back end and removing existing answers. Is the controller for the view
-quiz_answers.html.
-</pre>
+<code>quiz/quiz_answers.html</code>.
 
-##quiz_default_answers_controller
-<pre>
+##QuizDefaultAnswersController
+
 Handles creating default answers for quizes so the first user who
 answers the quiz can see and review an existing answer. Is the
-controller for the view default_answers.html.
-</pre>
+controller for the view <code>quiz/default_answers.html</code>.
 
-##quiz_list_controller
-<pre>
-Handles cloning existing quizes. The clonin is done by creating a
+
+##QuizListController
+
+Handles listing and cloning existing quizes. The cloning is done by creating a
 quiz that is otherwise identical to the cloned quiz except that it
 has a different id.
-</pre>
 
-##reviews_controller
-<pre>
+
+##ReviewsController
+
 Handles getting peer reviews given to the users and up- or downvoting
-them. Is the controller for the view reviews.html.
-</pre>
+them. Is the controller for the view <code>quiz/reviews.html</code>.
 
-##share_quiz_controller
-<pre>
+
+##ShareQuizController
+
 Exists only to pass the quiz id and the URL for the API so the view
-share.html can show them to the user.
-</pre>
+<code>quiz/share.html</code> can show them to the user.
+
 
 #Directives
-<pre>
-Directives used in the HTML-pages are located in
-src/main/webapp/assets/js/app/directives.
-</pre>
+
+Mostly jQuery plugins which have been turned into directives. Directives can be found in <code>src/main/webapp/assets/js/app/directives</code>.
+
 
 #Services
-<pre>
-Services are located in src/main/webapp/assets/js/app/services.
-</pre>
 
-##answer_formatter
-<pre>
+Services are located in <code>src/main/webapp/assets/js/app/services</code>.
 
-</pre>
+##AnswerFormatter
 
-##quiz_api_service
-<pre>
-Contains functions for making HTTP GET and POST calls. The functions are used
-by functions belonging to the controllers.
-</pre>
+Formats the quiz before sending it to the backend and also formats the quiz before displaying it to the user.
+
+##QuizAPI
+
+Contains functions for making HTTP GET and POST calls for creating and listing quizes, retrieving answers to a quiz etc. The functions are used by functions belonging to the controllers.
 
 #Views
-<pre>
-The HTML views are located in src/main/webapp/assets/js/app/services.
+The HTML views are located in <code>src/main/webapp/assets/js/app/services</code>.
 The views folder contains two other folders: quiz and widgets.
 The quiz folder contains views for different operations, such as
 creating or editing a quiz. The widgets folder contains HTML files
 for the components that quizes consists of, such as different
 question types.
-</pre>
