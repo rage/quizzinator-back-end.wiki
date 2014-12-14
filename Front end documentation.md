@@ -7,9 +7,13 @@ The front-end code can be found in <code>src/main/webapp/assets</cdoe> from the 
 root. The actual Javascript files can be found from the path 
 <code>src/main/webapp/assets/js/app</code>.
 
+#Development
+
+
+
 #Controllers
 
-<code>The controllers can be found in src/main/webapp/assets/js/app/controllers</code>.
+The controllers can be found in <code>src/main/webapp/assets/js/app/controllers</code>.
 
 ##CreateQuizController
 
@@ -24,7 +28,6 @@ Handels the editing of existing quizes. Is the controller for the view
 
 Handles sending images to the back end with POST-calls and getting them
 with GET-calls. Is the controller for the image widget and its template can be found in <code>quiz/widgets/image.html</code>.
-
 
 #ManageQuizController
 Holds are widget (like open question, multiple choice question etc.) information and their manipulation functions. It is the parent controller of <code>CreateQuizController</code> and <code>EditQuizController</code>.
