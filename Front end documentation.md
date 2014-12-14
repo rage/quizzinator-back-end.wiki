@@ -1,98 +1,33 @@
-# Folder structure
-<pre>
--build
-  -roboto
-    -...
-  -templates
-    -widgets
-      checkbox_question.html
-      open_question.html
-      multiple_choice_question.html
-      text_container.html
-    answered.html
-    error.html
-    login.html
-    peer_review_form.html
-    quiz_form.html
-  quiz.min.css
-  quiz.min.js
--css
-  quiz.less
--js
-  -controllers
-    main_controller.js
-    quiz_controller.js
-  -directives
-    -quiz.js
-  -services 
-    -answer_formatter.js
-    -api.js
-    -authentication.js
-  app.js
--tests
-  -app
-    quiz_controller_test.js
-  -node_modules
-    -.bin
-    -karma
-      -bin
-      -lib
-      -node_modules
-        -...
-      -static
-      -karma-chrome-launcher
-      -karma-jasmine
-      karma.conf.js
--vendor
-  -bootstrap
-    -...
-  -dependencies
-    -...
-  -font-awesome
-    -...
-  angular-mock.js
-gruntfile.js
-readme.md
-index.html
-karma.conf.js
-package.json
-<pre>
 #Overview
-<pre>
-Here is the documentation for the front end/user interface code in the
+
+Here is the documentation for the front-end and user interface code in the
 ohtu project.
 
-The front end code can be found in src/main/webapp/assets from the project
+The front-end code can be found in <code>src/main/webapp/assets</cdoe> from the project
 root. The actual Javascript files can be found from the path 
-src/main/webapp/assets/js/app.
-</pre>
+<code>src/main/webapp/assets/js/app</code>.
 
 #Controllers
-<pre>
-The controllers can be found in src/main/webapp/assets/js/app/controllers
-</pre>
 
-##create_quiz_controller
-<pre>
-Handels the creation of new quizes. Is the controller for the view new.html.
-</pre>
+<code>The controllers can be found in src/main/webapp/assets/js/app/controllers</code>.
 
-##edit_quiz_controller
-<pre>
+##CreateQuizController
+
+Handels the creation of new quizes. Is the controller for the view <code>quiz/new.html</code>.
+
+##EditQuizController
+
 Handels the editing of existing quizes. Is the controller for the view
-edit.html. 
-</pre>
+<code>quiz/edit.html</code>. 
 
-##image_controller
-<pre>
+##ImageController
+
 Handles sending images to the back end with POST-calls and getting them
-with GET-calls. Is the controller for the image.html widget.
-</pre>
+with GET-calls. Is the controller for the image widget and its template can be found in <code>quiz/widgets/image.html</code>.
 
-##manage_quiz_controller
-<pre>
 
-</pre>
+#ManageQuizController
+Holds are widget (like open question, multiple choice question etc.) information and their manipulation functions. It is the parent controller of <code>CreateQuizController</code> and <code>EditQuizController</code>.
 
 ##quiz_answers_controller
 <pre>
