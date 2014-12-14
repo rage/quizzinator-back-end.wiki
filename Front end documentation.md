@@ -15,6 +15,8 @@ The <code>Gruntfile.js</code> is located in the root of the <code>assets</code> 
 
 ##Tests
 
+The front-end tests are made with <a href="http://jasmine.github.io/">Jasmine</a> testing framework and can be run with <code>mvn jasmine:bdd</code> in the root of the project. Test files can be found in <code>js/test/app</code> folder.
+
 #Controllers
 
 The controllers can be found in <code>src/main/webapp/assets/js/app/controllers</code>.
