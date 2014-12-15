@@ -2,13 +2,13 @@
 
 ##Quiznator application
 
-* Architecture
+* <a href="https://github.com/kaint-ohtu/ohtu/wiki/Architecture">Architecture</a>
  * Overview of the whole application architecture
-* Back end documentation
+* <a href="https://github.com/kaint-ohtu/ohtu/wiki/Back-end-documentation">Back end documentation</a>
  * Documentation of the application back end, including database, controllers, etc.
-* Front end documentation
+* <a href="https://github.com/kaint-ohtu/ohtu/wiki/Front-end-documentation">Front end documentation</a>
  * Documentation of the application front end, including controllers, views, etc.
-* Installation
+* <a href="https://github.com/kaint-ohtu/ohtu/wiki/Installation">Installation</a>
  * How to install the application
 
 ##Quiz plugin
