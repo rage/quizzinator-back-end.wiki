@@ -73,8 +73,9 @@ The date this answer was given.
 review:
 Contents of the review.
 
-reviewCount:
-How many times this peer review has been reviewed.
+ratings:
+How the review has been rated, every time the review is rated
+its rating has 1 added to or subtracted from it.
 </pre>
 
 ##ReviewRating
