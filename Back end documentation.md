@@ -52,14 +52,14 @@ username:
 The username of the user that answered the question.
 
 ip:
+Ip address where the answer came from. Can be useful for
+removing spam and for other security reasons.
 
 url:
+URL of the answer submitting POST-request.
 
 answer:
 Array containing the answers to a quiz.
-
-reviewCount:
-How many times this answer has been reviewed.
 
 placeholder:
 whether or not this answer is a placeholder.
@@ -93,22 +93,25 @@ name:
 Username
 </pre>
 
-##ClickData
+##EventData
 <pre>
 saveTime:
 Time when the clickData was written to memory.
 
-clickTime:
-Time when the click was made.
+eventTime:
+Time when the event ocurred.
 
 element:
-Name of the element that was clicked.
+Name of the element that had an action performed on it.
 
 action:
+The action user did, a click for example.
 
 value:
+Value of element after the action.
 
 childElement:
+If element clicked has child elements.
 </pre>
 
 ##fileObject
