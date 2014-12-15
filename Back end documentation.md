@@ -215,15 +215,16 @@ can use.
 
 ##EventDataModel
 <pre>
-EventDataModel is the form in which the front end sends the event data for the
-back end. It is reformatted by the EventDataService into a form that can be saved
-into the EventDataRepository.
+EventDataModel is the form in which the front end sends the event data for
+the back end. It is reformatted by the EventDataService into a form that can
+be saved into the EventDataRepository.
 </pre>
 
 ##NewAnswerResponseModel
 <pre>
-Model for when the user makes a new answer to the quiz. It is used by QuizService's
-submit answer and contains less information than the domain QuizAnswer.
+Model for when the user makes a new answer to the quiz. It is used by
+QuizService's submit answer and contains less information than the domain
+QuizAnswer.
 </pre>
 
 ##QuizPointModel
@@ -248,34 +249,9 @@ how many times the user has answered the quiz, how many times
 the user has reviewed other users' answers and how many times the
 user has rated other users' reviews.
 </pre>
-## POST /quiz
-<pre>
-{
-   title: 'My quiz',
-   items: [
-      {
-         id: 1,
-         type: 'open_question',
-         order: 0,
-         question: 'My question'
-      },
-      ...
-   ]
-}
-</pre>
 
-## GET /quiz/{id}
+#Serializer and deserializer
 <pre>
-{
-   id: 1,
-   title: 'My quiz',
-   items: [
-      {
-         type: 'open_question',
-         order: 0,
-         question: 'My question'
-      },
-      ...
-   ]
-}
+UserJsonSerializer and UserJsonDeserializer are used by the domain User
+to convert username into JSON from string and to string from JSON.
 </pre>
