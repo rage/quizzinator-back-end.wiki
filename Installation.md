@@ -1,6 +1,6 @@
 ##Prerequisites
 <pre>
-This application needs JDK, Maven, npm nad grunt to work.
+This application needs JDK, Maven. For development you also need npm and grunt.
 </pre>
 
 ##Installation
