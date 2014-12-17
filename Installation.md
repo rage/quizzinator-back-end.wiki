@@ -1,6 +1,6 @@
 ##Prerequisites
 
-This application needs Java 6 runtime and uses Maven for building and testing automation. For development you also need npm and grunt.
+This application needs JRE 6 and uses Maven for building and testing. For development you also need npm and grunt.
 
 ##Installation
 
