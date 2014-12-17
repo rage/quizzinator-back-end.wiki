@@ -53,7 +53,7 @@ WAR file can be run with `java -jar ohtu.war`. Without other options the applica
 | DATABASE_USERNAME | quizusr        |
 | DATABASE_PASSWORD | d8f1a700       |
 
-Options `--server.address` and `--server.port` determine the binding IP-address and TCP-port.
+Options `--server.address` and `--server.port` determine the IP-address and TCP-port to listen to.
 
 This script has been used to test the application in production like-environment.
 
