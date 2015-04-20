@@ -2,7 +2,7 @@
 
 ##Quiznator application
 
-* <a href="https://github.com/kaint-ohtu/ohtu/wiki/Architecture">Architecture</a>
+* <Architecture>
  * Overview of the whole application architecture
 * <a href="https://github.com/kaint-ohtu/ohtu/wiki/Back-end-documentation">Back end documentation</a>
  * Documentation of the application back end, including database, controllers, etc.
